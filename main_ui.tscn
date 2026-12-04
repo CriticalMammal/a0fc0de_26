@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://0feiyrc8xofi"]
 
+[ext_resource type="Script" uid="uid://b7exxpqeptxo6" path="res://src/ui_main.gd" id="1_2ppmm"]
+
 [node name="mainUI" type="Control" unique_id=1634624438]
 layout_mode = 3
 anchors_preset = 15
@@ -7,6 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_2ppmm")
 
 [node name="bg" type="Panel" parent="." unique_id=619281774]
 layout_mode = 1
@@ -27,3 +30,13 @@ max_columns = 10
 item_0/text = "item1"
 item_1/text = "item2"
 item_2/text = "item3"
+
+[node name="btn_file_picker" type="Button" parent="." unique_id=1592767303]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 114.0
+offset_right = 176.0
+offset_bottom = 145.0
+text = "File Picker"
+
+[node name="FileDialog" type="FileDialog" parent="." unique_id=1175609248]
